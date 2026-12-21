@@ -76,15 +76,23 @@ class Experience {
 const experience = [
   Experience(
     period: 'Dec 2025 - Present',
-    role: 'Software developer',
+    role: 'Backend Engineer - Golang',
     organization: 'ReTrade Marketplace · Nairobi, Kenya',
     description:
         'Contributing to a Flutter product that brings together authentication, marketplace workflows and connected backend services. I work across the mobile experience and supporting systems, turning product requirements into reliable features and helping keep the platform maintainable as it grows.',
     tags: ['Flutter', 'Product', 'Golang', 'Backend', 'APIs', 'MySQL', 'VPS'],
   ),
   Experience(
+    period: 'Sept 2025 - Present',
+    role: 'Mobile Developer - Flutter',
+    organization: 'BodEr Technologies · Remote, Kenya',
+    description:
+        'As a Flutter Developer for BodEr, I built and maintained both the User and Rider mobile applications powering a ride-hailing platform. My focus was on creating a fast, resilient, and modular architecture that performs reliably in real-world network conditions.\n\n Key highlights include designing a unified map abstraction package that wraps Google Maps and OpenStreetMap behind a single interface—allowing instant provider switching without touching host app code. I also built offline-first synchronization using Hive reactive streams, implemented custom map markers and polylines, and integrated Firebase and Sentry to keep performance traces clean and beta releases smooth.',
+    tags: ['Android', 'GoogleMaps', 'Mapbox Maps', 'OpenStreetMap', 'PlayStore', 'Product'],
+  ),
+  Experience(
     period: 'Dec 2024 - September 2026',
-    role: 'Software developer',
+    role: 'Mobile Developer - Flutter',
     organization: 'Volane International · Karen, Kenya',
     description:
         'Building and supporting digital products across Android and iOS, from implementation through store release. My work combines mobile engineering, product thinking and practical delivery, with attention to the details that make an app dependable for the people using it.',
