@@ -266,7 +266,7 @@ class App extends StatelessComponent {
                 ]),
                 div([
                   span(classes: 'service-number', [text('SPEAKING')]),
-                  strong([text('FlutterCok Kenya Conference')]),
+                  strong([text('FlutterCon Kenya Conference')]),
                   span([
                     text(
                       'Third annual conference · Speaker on “Beyond the API Call: On-Device AI in Flutter with LiteRT and Offline-First Architecture”',
